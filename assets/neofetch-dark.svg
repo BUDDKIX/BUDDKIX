@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 326" width="860" height="326" role="img" aria-label="BUDDKIX neofetch terminal card (dark theme)">
+  <style>
+    .mono {
+      font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, Monaco, "Liberation Mono", "Courier New", monospace;
+      white-space: pre;
+    }
+    .blink {
+      animation: blink 1.05s step-end infinite;
+    }
+    .zzz {
+      animation: floatFade 2.6s ease-in-out infinite;
+    }
+    .pulse {
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes floatFade {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+  </style>
+
+  <!-- Terminal Window Frame -->
+  <rect x="1" y="1" width="858" height="324" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Top Title Bar -->
+  <path d="M1 13 Q1 1 13 1 H847 Q859 1 859 13 V38 H1 Z" fill="#161b22" />
+  <line x1="1" y1="38" x2="859" y2="38" stroke="#30363d" stroke-width="1" />
+
+  <!-- Window Controls -->
+  <circle cx="22" cy="19.5" r="5.5" fill="#ff5f56" />
+  <circle cx="40" cy="19.5" r="5.5" fill="#ffbd2e" />
+  <circle cx="58" cy="19.5" r="5.5" fill="#27c93f" />
+
+  <text x="80" y="24" class="mono" font-size="13" fill="#8b949e">buddkix@linux — zsh — neofetch</text>
+  <circle cx="782" cy="19.5" r="4" fill="#3fb950" class="pulse" />
+  <text x="793" y="24" class="mono" font-size="12" fill="#3fb950">online</text>
+
+  <!-- Vertical Separator -->
+  <line x1="316" y1="50" x2="316" y2="278" stroke="#30363d" stroke-width="1" stroke-dasharray="4 4" />
+
+  <!-- Left Panel: 4-Cat ASCII Squad -->
+  <!-- Cat 1: Curious sitting cat -->
+  <g class="mono" font-size="13" fill="#ffa657">
+    <text x="28" y="68" xml:space="preserve">  /\_/\</text>
+    <text x="28" y="86" xml:space="preserve"> ( o.o )</text>
+    <text x="28" y="104" xml:space="preserve">  &gt; ^ &lt;</text>
+    <text x="28" y="122" xml:space="preserve"> /|   |\</text>
+    <text x="28" y="140" xml:space="preserve">(_|   |_)</text>
+  </g>
+
+  <!-- Cat 2: Playful happy kitten -->
+  <g class="mono" font-size="13" fill="#d2a8ff">
+    <text x="128" y="74" xml:space="preserve">   /\_/\</text>
+    <text x="128" y="92" xml:space="preserve">  ( ^.^ )</text>
+    <text x="128" y="110" xml:space="preserve">  /     \  <tspan fill="#8b949e">~</tspan></text>
+    <text x="128" y="128" xml:space="preserve"> (")___(")/</text>
+  </g>
+
+  <!-- Cat 4: Peeking kitten on the shelf -->
+  <g class="mono" font-size="13" fill="#39c5cf">
+    <text x="228" y="143" xml:space="preserve"> /\_/\</text>
+    <text x="228" y="159" xml:space="preserve">( o.o )</text>
+  </g>
+  <line x1="22" y1="163" x2="224" y2="163" stroke="#30363d" stroke-width="1" />
+  <line x1="286" y1="163" x2="306" y2="163" stroke="#30363d" stroke-width="1" />
+
+  <!-- Cat 3: Curled sleeping cat -->
+  <g class="mono" font-size="13" fill="#79c0ff">
+    <text x="36" y="184" fill="#3fb950" class="zzz" xml:space="preserve">       z Z</text>
+    <text x="36" y="200" xml:space="preserve">      |\      _,,,---,,_</text>
+    <text x="36" y="218" xml:space="preserve">     /,`.-'`'    -.  ;-;;,_</text>
+    <text x="36" y="236" xml:space="preserve">    |,4-  ) )-,_. ,\ (  `'-'</text>
+    <text x="36" y="254" xml:space="preserve">   '---''(_/--'  `-'\_)</text>
+  </g>
+
+  <text x="28" y="275" class="mono" font-size="12" fill="#8b949e" xml:space="preserve">// 4 cats supervising commits</text>
+
+  <!-- Right Panel: Neofetch System Readout -->
+  <g class="mono" font-size="13">
+    <text x="340" y="74" font-size="15" font-weight="700" fill="#58a6ff">buddkix<tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">github</tspan></text>
+    <text x="340" y="93" fill="#30363d">────────────────────────────────────────────────────</text>
+
+    <text x="340" y="116" font-weight="700" fill="#d2a8ff">Role</text>
+    <text x="416" y="116" fill="#e6edf3">Student · Learning &amp; Building</text>
+
+    <text x="340" y="140" font-weight="700" fill="#d2a8ff">Focus</text>
+    <text x="416" y="140" fill="#e6edf3">AI Engineering · Systems · Linux</text>
+
+    <text x="340" y="164" font-weight="700" fill="#d2a8ff">Langs</text>
+    <text x="416" y="164" fill="#ffa657">Rust<tspan fill="#8b949e"> · </tspan><tspan fill="#79c0ff">C++</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#58a6ff">TypeScript</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#3fb950">Python</tspan></text>
+
+    <text x="340" y="188" font-weight="700" fill="#d2a8ff">OS</text>
+    <text x="416" y="188" fill="#e6edf3">Linux (daily driver &amp; terminal)</text>
+
+    <text x="340" y="212" font-weight="700" fill="#d2a8ff">Quest</text>
+    <text x="416" y="212" fill="#e6edf3">Exploring AI engineering from scratch</text>
+
+    <text x="340" y="236" font-weight="700" fill="#d2a8ff">Status</text>
+    <text x="416" y="236" fill="#3fb950">Self-taught · always leveling up</text>
+
+    <!-- Neofetch Color Palette Swatches -->
+    <rect x="340" y="254" width="24" height="14" rx="3" fill="#ff5f56" />
+    <rect x="368" y="254" width="24" height="14" rx="3" fill="#ffa657" />
+    <rect x="396" y="254" width="24" height="14" rx="3" fill="#ffbd2e" />
+    <rect x="424" y="254" width="24" height="14" rx="3" fill="#3fb950" />
+    <rect x="452" y="254" width="24" height="14" rx="3" fill="#39c5cf" />
+    <rect x="480" y="254" width="24" height="14" rx="3" fill="#58a6ff" />
+    <rect x="508" y="254" width="24" height="14" rx="3" fill="#d2a8ff" />
+    <rect x="536" y="254" width="24" height="14" rx="3" fill="#e6edf3" />
+  </g>
+
+  <!-- Bottom Prompt Bar -->
+  <line x1="20" y1="286" x2="840" y2="286" stroke="#30363d" stroke-width="1" />
+  <text x="28" y="309" class="mono" font-size="13" xml:space="preserve"><tspan fill="#3fb950">buddkix@linux</tspan><tspan fill="#8b949e">:~$</tspan> <tspan fill="#e6edf3">cargo run --release</tspan> <tspan fill="#8b949e"># learning rust, c++, ts, python &amp; ai </tspan><tspan fill="#58a6ff" class="blink">█</tspan></text>
+</svg>
